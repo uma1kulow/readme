@@ -1,103 +1,68 @@
-<!-- Анимированный заголовок -->
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Montserrat&size=28&duration=3000&pause=500&color=00F0FF&center=true&vCenter=true&width=600&lines=Umarkulov+Ilyaz;Frontend+Developer;UI%2FUX+Lover;Clean+Code+Enthusiast" />
-</h1>
+<div align="center">
 
-<!-- Градиентная линия -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=4" />
-</p>
+<h1>👋 Привет, я Umar Kulov</h1>
+<h3>Frontend Developer</h3>
+
+<p>Создаю быстрые, современные и красивые интерфейсы с акцентом на UX и анимации.</p>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Frontend+Developer;React+%7C+Vue+%7C+Angular;JavaScript+%7C+TypeScript;UI%2FUX+Design+Lover" />
+
+</div>
+
+---
 
 ## 🚀 Обо мне
 
-Я — **Frontend разработчик**, который любит:
-- Красивый UI/UX  
-- Чистый и понятный код  
-- Быстрые и оптимизированные сайты  
-
-Работаю с современными технологиями и постоянно учусь новому.
+- 💻 Фронтенд разработчик  
+- 🎨 Люблю анимации, градиенты и плавные переходы  
+- ⚡ Работаю с современными технологиями  
+- 📍 Кыргызстан  
 
 ---
 
-## 🧠 Навыки
+## 🛠️ Мои навыки
 
-### 🎨 Frontend
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,redux,vue,tailwind" />
-</p>
+### 💻 Frontend
+![HTML](https://img.shields.io/badge/HTML5-FF5722?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-2196F3?style=for-the-badge&logo=css3&logoColor=white)
+![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TS](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
-### 🧩 Дополнительно знаю (основы)
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,dart" />
-</p>
+### ⚛️ Frameworks & Libraries
+![React](https://img.shields.io/badge/React-00D8FF?style=for-the-badge&logo=react&logoColor=black)
+![Vue](https://img.shields.io/badge/Vue-42B883?style=for-the-badge&logo=vue.js&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 
-### 🛠 Инструменты
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,figma,vscode" />
-</p>
+### 🎨 Design & Tools
+![Figma](https://img.shields.io/badge/Figma-000?style=for-the-badge&logo=figma&logoColor=white)
+![AdobeXD](https://img.shields.io/badge/Adobe_XD-470137?style=for-the-badge&logo=adobe-xd&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
+![PicsArt](https://img.shields.io/badge/PicsArt-8A2BE2?style=for-the-badge&logo=picsart&logoColor=white)
 
----
-
-## ✨ Анимация и стиль
-
-Я люблю:
-- Плавные переходы
-- Анимации
-- Градиенты
-- Современный дизайн
-
-Использую:
-- CSS Animations
-- Framer Motion
-- GSAP
-- Tailwind + Custom Animations
+### 🧩 Other
+- Git / GitHub  
+- UI/UX  
+- CSS Animations  
+- Responsive Design  
+- Clean Code  
 
 ---
 
-## 📊 GitHub Статистика
+## ✨ Анимации и стиль
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=umarkulov&show_icons=true&theme=tokyonight" />
-</p>
+```css
+button {
+  background: linear-gradient(45deg, #00f7ff, #7f00ff);
+  border: none;
+  padding: 14px 30px;
+  color: white;
+  font-weight: bold;
+  border-radius: 30px;
+  transition: all 0.4s ease;
+}
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=umarkulov&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=umarkulov&layout=compact&theme=tokyonight" />
-</p>
-
----
-
-## 🌐 Социальные сети
-
-<p align="center">
-  <a href="https://t.me/uma1kulov">
-    <img src="https://img.shields.io/badge/Telegram-Gradient?style=for-the-badge&logo=telegram&logoColor=white&color=blue" />
-  </a>
-  <a href="https://instagram.com/umarkulov_">
-    <img src="https://img.shields.io/badge/Instagram-Gradient?style=for-the-badge&logo=instagram&logoColor=white&color=purple" />
-  </a>
-</p>
-
----
-
-## 📞 Контакты
-
-- 📱 Телефон: **0509323259**
-- 💬 Telegram: **@uma1kulov**
-- 📸 Instagram: **@umarkulov_**
-
----
-
-## ⚡ Цель
-
-> Делать быстрые, красивые и удобные сайты,  
-> которые приятно использовать и легко поддерживать.
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer"/>
-</p>
+button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 25px rgba(0,247,255,0.7);
+}
